@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Study Time Optimizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <h1>📚 Study Time Optimizer</h1>
+        <p class="subtitle">Plan smarter, not longer</p>
+
+        <div class="card">
+            <label>Total Study Hours / Day</label>
+            <input type="number" id="totalHours" placeholder="eg. 4">
+
+            <label>Subject Name</label>
+            <input type="text" id="subjectName" placeholder="eg. Math">
+
+            <label>Difficulty</label>
+            <select id="difficulty">
+                <option value="1">Easy (1)</option>
+                <option value="2">2</option>
+                <option value="3">Medium (3)</option>
+                <option value="4">4</option>
+                <option value="5">Hard (5)</option>
+            </select>
+
+            <button onclick="addSubject()">➕ Add Subject</button>
+        </div>
+
+        <div class="card">
+            <h3>📌 Added Subjects</h3>
+            <ul id="subjectList"></ul>
+        </div>
+
+        <button class="generate" onclick="generatePlan()">Generate Study Plan</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
