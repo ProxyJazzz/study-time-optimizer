@@ -8,7 +8,7 @@ This project focuses on **logic-driven planning** rather than guesswork, making 
 
 ## 🚀 Live Demo
 
-👉 https://proxyjazzz.github.io/study-time-optimizer/
+👉 [https://proxyjazzz.github.io/study-time-optimizer/](https://lambent-hotteok-72b5d4.netlify.app)
 
 ---
 
